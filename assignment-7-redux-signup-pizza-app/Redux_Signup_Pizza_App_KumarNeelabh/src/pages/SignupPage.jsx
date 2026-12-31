@@ -52,9 +52,8 @@ export default function SignupPage() {
   return (
     <section className="card form-shell">
       <div className="section-head">
-        <span className="pill">userSlice • Redux-Managed Form</span>
         <h1>Create Account</h1>
-        <p>All inputs, validation errors, loading, and submission states live inside Redux.</p>
+        <p>Sign up to save your profile details and place orders faster.</p>
       </div>
 
       <form onSubmit={handleSubmit} className="stack-form" noValidate>

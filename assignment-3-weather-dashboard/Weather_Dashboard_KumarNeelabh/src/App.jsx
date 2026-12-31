@@ -151,11 +151,8 @@ export default function App() {
     <div className="dashboard-shell">
       <main className="dashboard">
         <header className="dash-header">
-          <span className="eyebrow">useEffect &amp; Side-Effect Management</span>
-          <h1>Weather Information Dashboard</h1>
-          <p>
-            Live API weather tracking with AbortController cleanup, dependency arrays, debounced hints, and 60s auto-refresh.
-          </p>
+          <h1>Weather Dashboard</h1>
+          <p>Check current temperature, humidity, wind speed, and pressure for any city.</p>
         </header>
 
         <SearchCity
@@ -188,7 +185,7 @@ export default function App() {
         />
 
         <footer className="dash-footer">
-          Tutedude React.js Assignment 3 &bull; Kumar Neelabh
+          Weather Dashboard &middot; React Assignment 3
         </footer>
       </main>
     </div>

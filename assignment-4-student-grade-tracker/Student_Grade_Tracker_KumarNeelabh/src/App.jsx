@@ -174,12 +174,8 @@ class App extends Component {
       <div className="page">
         <main className="container">
           <header className="hero">
-            <span className="eyebrow">React Class Components &amp; Lifecycle</span>
             <h1>Student Grade Tracker</h1>
-            <p>
-              Built entirely with ES6 class components (<code>extends Component</code>),{' '}
-              <code>this.state</code>, <code>setState()</code>, and lifecycle methods.
-            </p>
+            <p>Add students, update grades (0–100), filter pass/fail status, and track lifecycle events.</p>
           </header>
 
           <StudentForm onAddStudent={this.handleAddStudent} />
@@ -221,7 +217,7 @@ class App extends Component {
           />
 
           <footer className="footer">
-            Tutedude React.js Assignment 4 &bull; Kumar Neelabh
+            Student Grade Tracker &middot; React Assignment 4
           </footer>
         </main>
       </div>

@@ -7,12 +7,6 @@ export default function Hero() {
       id="home"
       className="relative overflow-hidden bg-white dark:bg-slate-950 pt-10 pb-16 sm:pt-14 sm:pb-24"
     >
-      {/* Subtle decorative warm glow */}
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -top-24 -right-24 w-96 h-96 rounded-full bg-orange-200/40 dark:bg-orange-500/10 blur-3xl"
-      />
-
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 items-center gap-12 lg:gap-8">
         {/* Left Column: Content */}
         <motion.div

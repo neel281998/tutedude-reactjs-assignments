@@ -63,8 +63,7 @@ export default function CheckoutPage() {
   return (
     <section className="card form-shell">
       <div className="section-head">
-        <span className="pill">Checkout Flow</span>
-        <h1>Complete Your Order</h1>
+        <h1>Checkout</h1>
         <p>Review your total and confirm delivery details.</p>
       </div>
 

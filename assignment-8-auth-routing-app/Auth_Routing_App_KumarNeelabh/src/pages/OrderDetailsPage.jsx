@@ -29,7 +29,6 @@ export default function OrderDetailsPage() {
 
   return (
     <section className="card prose-card">
-      <span className="pill">Dynamic Order Route • /order/:orderId</span>
       <h1>Order {orderId}</h1>
 
       {loading && <p className="muted">Loading order details...</p>}

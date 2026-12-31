@@ -22,8 +22,7 @@ export default function CartPage() {
     <section className="card">
       <div className="head-row">
         <div>
-          <span className="pill">cartSlice • Memoized createSelector</span>
-          <h1>Your Shopping Cart</h1>
+          <h1>Shopping Cart</h1>
         </div>
         {items.length > 0 && (
           <button

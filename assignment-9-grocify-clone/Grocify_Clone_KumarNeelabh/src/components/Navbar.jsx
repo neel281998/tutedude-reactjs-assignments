@@ -29,14 +29,9 @@ export default function Navbar({ darkMode, onToggleTheme, wishlistCount = 2, car
         {/* Logo */}
         <a
           href="#home"
-          className="flex items-center gap-2 text-lg sm:text-2xl font-extrabold tracking-tight text-slate-900 dark:text-white shrink-0 whitespace-nowrap"
+          className="text-lg sm:text-2xl font-extrabold tracking-tight text-slate-900 dark:text-white shrink-0 whitespace-nowrap"
         >
-          <span className="w-8 h-8 sm:w-10 sm:h-10 rounded-xl bg-gradient-to-br from-orange-400 to-[#F97316] text-white grid place-items-center shadow-md shadow-orange-500/25 text-base sm:text-lg">
-            G
-          </span>
-          <span>
-            Gr<span className="text-[#F97316]">o</span>cify<span className="hidden sm:inline"> Website</span>
-          </span>
+          Gr<span className="text-[#F97316]">o</span>cify<span className="hidden sm:inline"> Website</span>
         </a>
 
         {/* Desktop Nav Links */}

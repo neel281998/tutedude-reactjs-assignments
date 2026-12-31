@@ -6,23 +6,16 @@ export default function EffectStatusBar({
   fetchCount,
 }) {
   return (
-    <aside className="effect-bar" aria-label="useEffect Lifecycle Status">
-      <div className="effect-item">
-        <span>Active Dependency</span>
-        <strong>city = &ldquo;{selectedCity}&rdquo;</strong>
-      </div>
-      <div className="effect-item">
-        <span>API Fetches</span>
-        <strong>{fetchCount}</strong>
-      </div>
-      <div className="effect-item">
-        <span>Auto-Refresh Timer</span>
-        <strong>{autoRefresh ? `Next in ${countdown}s` : 'Paused'}</strong>
-      </div>
-      <div className="effect-item">
-        <span>Resize Listener</span>
-        <strong>{viewportWidth}px</strong>
-      </div>
+    <aside className="status-line" aria-label="Dashboard Status">
+      <span>City: {selectedCity}</span>
+      <span>&middot;</span>
+      <span>Fetches: {fetchCount}</span>
+      <span>&middot;</span>
+      <span>{autoRefresh ? `Next refresh in ${countdown}s` : 'Auto-refresh paused'}</span>
+      <span>&middot;</span>
+      <span>Viewport: {viewportWidth}px</span>
+      <span>&middot;</span>
+      <span>Press <code>/</code> to search</span>
     </aside>
   );
 }

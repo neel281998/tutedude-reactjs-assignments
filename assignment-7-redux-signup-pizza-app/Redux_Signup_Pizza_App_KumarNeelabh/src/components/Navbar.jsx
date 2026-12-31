@@ -19,13 +19,7 @@ export default function Navbar() {
   return (
     <header className="topbar">
       <div className="topbar-inner">
-        <div className="brand">
-          <span className="brand-mark">R</span>
-          <div>
-            <strong>Redux Pizza Hub</strong>
-            <small>Redux Toolkit &bull; Kumar Neelabh</small>
-          </div>
-        </div>
+        <span className="site-title">Pizza Store</span>
 
         <nav className="nav-tabs" aria-label="Primary">
           {navItems.map((item) => (
@@ -53,7 +47,7 @@ export default function Navbar() {
               </button>
             </>
           ) : (
-            <span className="guest-tag">Guest Mode</span>
+            <span className="guest-tag">Guest</span>
           )}
         </div>
       </div>

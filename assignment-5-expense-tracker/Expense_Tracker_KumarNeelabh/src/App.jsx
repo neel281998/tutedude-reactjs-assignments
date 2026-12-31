@@ -31,12 +31,8 @@ export default function App() {
     <div className="page">
       <main className="container">
         <header className="header">
-          <span className="eyebrow">Custom React Hooks &amp; LocalStorage</span>
           <h1>Personal Expense Tracker</h1>
-          <p>
-            Powered by <code>useLocalStorage</code>, <code>useFormInput</code>,{' '}
-            <code>useExpenses</code>, and <code>useExpenseFilters</code>.
-          </p>
+          <p>Log daily spending, filter by category or date, and review monthly totals.</p>
         </header>
 
         <Summary
@@ -87,7 +83,7 @@ export default function App() {
         </div>
 
         <footer className="footer">
-          Tutedude React.js Assignment 5 &bull; Kumar Neelabh
+          Personal Expense Tracker &middot; React Assignment 5
         </footer>
       </main>
     </div>

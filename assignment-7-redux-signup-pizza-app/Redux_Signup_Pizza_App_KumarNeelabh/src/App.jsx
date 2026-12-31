@@ -21,7 +21,7 @@ export default function App() {
         {activePage === 'checkout' && <CheckoutPage />}
       </main>
       <footer className="footer">
-        Tutedude React.js Assignment 7 &bull; Redux Toolkit &amp; Plain React 18
+        <div className="footer-inner">Pizza Store &middot; React Assignment 7</div>
       </footer>
       <ToastContainer />
       <ConfirmModal />

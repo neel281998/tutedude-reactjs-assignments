@@ -9,7 +9,7 @@ export default function App() {
         <AppRoutes />
       </main>
       <footer className="footer">
-        Tutedude React.js Assignment 8 &bull; Kumar Neelabh
+        <div className="footer-inner">AuthRoute &middot; React Assignment 8</div>
       </footer>
     </div>
   );

@@ -16,7 +16,6 @@ export default function ProfilePage() {
 
   return (
     <section className="card prose-card">
-      <span className="pill">Dynamic Route • useParams()</span>
       <h1>Profile #{userId}</h1>
       <div className="detail-grid">
         <div><span>Name</span><strong>{profile.name}</strong></div>

@@ -6,33 +6,32 @@ export default function HomePage() {
 
   return (
     <section className="hero-card">
-      <span className="pill">React Router v6 • AuthContext • Jest &amp; RTL</span>
-      <h1>Multi-Page Authentication &amp; Protected Routing</h1>
+      <h1>Multi-Page Auth &amp; Protected Routes</h1>
       <p>
-        Explore client-side navigation, dynamic URL parameters (<code>/profile/:userId</code>,{' '}
-        <code>/order/:orderId</code>), protected dashboard routes, and automated component testing.
+        Client-side navigation with dynamic routes (<code>/profile/:userId</code>,{' '}
+        <code>/order/:orderId</code>), nested dashboard views, and protected route redirects.
       </p>
       <div className="cta-row">
         <Link to={isAuthenticated ? '/dashboard' : '/login'} className="btn btn-primary">
-          {isAuthenticated ? 'Open Dashboard →' : 'Sign In to Continue →'}
+          {isAuthenticated ? 'Open Dashboard' : 'Sign In'}
         </Link>
         <Link to="/about" className="btn btn-outline">
-          Learn More
+          About
         </Link>
       </div>
 
       <div className="feature-grid">
         <div className="mini-card">
-          <h3>Part A • Routing</h3>
-          <p>BrowserRouter, NavLink active states, nested dashboard routes, dynamic params, and 404 fallback.</p>
+          <h3>Routing</h3>
+          <p>Active NavLink styles, nested dashboard routes, dynamic URL params, and 404 page.</p>
         </div>
         <div className="mini-card">
-          <h3>Part B • AuthContext</h3>
-          <p>Validated Login/Signup flows, protected route guards, and localStorage session persistence.</p>
+          <h3>Authentication</h3>
+          <p>Validated Login and Signup forms, protected routes, and persistent session state.</p>
         </div>
         <div className="mini-card">
-          <h3>Part C • Testing</h3>
-          <p>Jest + React Testing Library covering Counter, async calls, mocks, act(), Context &amp; Router.</p>
+          <h3>Component Tests</h3>
+          <p>Jest and React Testing Library coverage for Counter, async mocks, Context, and Router.</p>
         </div>
       </div>
     </section>

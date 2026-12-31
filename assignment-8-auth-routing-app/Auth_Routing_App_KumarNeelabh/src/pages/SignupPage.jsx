@@ -41,7 +41,6 @@ export default function SignupPage() {
 
   return (
     <section className="card auth-card">
-      <span className="pill">Create Account</span>
       <h1>Sign Up</h1>
       <p className="muted">All fields are validated before enabling account creation.</p>
 

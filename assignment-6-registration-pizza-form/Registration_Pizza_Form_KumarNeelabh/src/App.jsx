@@ -10,13 +10,7 @@ export default function App() {
     <div className="page">
       <header className="topbar">
         <div className="topbar-inner">
-          <div className="brand">
-            <span className="brand-dot">M</span>
-            <div>
-              <strong>Mario&apos;s Pizza &amp; Registration</strong>
-              <small>React Forms &amp; Validation &bull; Kumar Neelabh</small>
-            </div>
-          </div>
+          <span className="site-title">Mario&apos;s Pizza</span>
 
           <nav className="tabs" role="tablist" aria-label="Form Modules">
             <button
@@ -53,7 +47,7 @@ export default function App() {
       </main>
 
       <footer className="footer">
-        Tutedude React.js Assignment 6 &bull; Plain React 18 &amp; CSS
+        <div className="footer-inner">Mario&apos;s Pizza &middot; React Assignment 6</div>
       </footer>
     </div>
   );

@@ -13,9 +13,8 @@ export default function Navbar() {
   return (
     <header className="topbar">
       <div className="topbar-inner">
-        <NavLink to="/" className="brand">
-          <span className="brand-mark">A</span>
-          <span>AuthRoute Hub</span>
+        <NavLink to="/" className="site-title">
+          AuthRoute
         </NavLink>
 
         <nav className="nav-links" aria-label="Main navigation">

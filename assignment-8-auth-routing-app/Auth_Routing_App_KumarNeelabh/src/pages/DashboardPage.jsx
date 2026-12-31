@@ -53,7 +53,6 @@ export default function DashboardPage() {
     <section className="card dash-card">
       <div className="dash-head">
         <div>
-          <span className="pill">Protected Route • Nested Layout</span>
           <h1>Dashboard</h1>
         </div>
         <nav className="subnav" aria-label="Dashboard sections">

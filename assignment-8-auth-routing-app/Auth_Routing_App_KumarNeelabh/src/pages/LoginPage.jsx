@@ -46,7 +46,6 @@ export default function LoginPage() {
 
   return (
     <section className="card auth-card">
-      <span className="pill">Part B • Authentication</span>
       <h1>Sign In</h1>
       <p className="muted">
         Login to access protected routes (Dashboard, Profile, and Order Details).

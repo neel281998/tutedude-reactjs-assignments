@@ -61,8 +61,7 @@ export default function ExpenseForm({ editingExpense, onAdd, onUpdate, onCancelE
   return (
     <form className="card expense-form" onSubmit={handleSubmit} noValidate>
       <div className="card-heading">
-        <h2>{editingExpense ? 'Edit Expense' : 'Add New Expense'}</h2>
-        <span className="hook-tag">useFormInput()</span>
+        <h2>{editingExpense ? 'Edit Expense' : 'Add Expense'}</h2>
       </div>
 
       <div className="field">

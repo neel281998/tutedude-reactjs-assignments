@@ -102,7 +102,7 @@ export default function App() {
             </p>
           </div>
           <p className="text-sm text-slate-400 text-center sm:text-right">
-            Tutedude React.js Assignment 9 &bull; Kumar Neelabh
+            &copy; 2026 Grocify. Fresh Organic Groceries.
           </p>
         </div>
       </footer>

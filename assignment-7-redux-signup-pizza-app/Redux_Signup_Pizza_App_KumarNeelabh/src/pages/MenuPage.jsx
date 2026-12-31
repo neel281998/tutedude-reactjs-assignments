@@ -43,9 +43,8 @@ export default function MenuPage() {
     <section className="menu-layout">
       <div className="card">
         <div className="section-head">
-          <span className="pill">pizzaSlice • Dynamic Redux Rules</span>
           <h1>Build Your Pizza</h1>
-          <p>Select <strong>Large (12&quot;)</strong> to unlock exclusive gourmet Premium Toppings.</p>
+          <p>Choose <strong>Large (12&quot;)</strong> to unlock premium toppings.</p>
         </div>
 
         <div className="stack-form">
@@ -152,7 +151,7 @@ export default function MenuPage() {
       </div>
 
       <aside className="card preview-card">
-        <h3>Live Redux Preview</h3>
+        <h3>Order Preview</h3>
         <ul className="preview-list">
           <li><span>Size</span><strong>{sizeObj.label}</strong></li>
           <li><span>Crust</span><strong>{crustObj.label}</strong></li>

@@ -85,9 +85,8 @@ export default function RegistrationForm({ onRegistered, onGoToPizza }) {
   return (
     <section className="card form-card" aria-label="User Registration Form">
       <div className="card-header">
-        <span className="badge">Part 1 • Real-Time Validation</span>
-        <h2>Create Your Account</h2>
-        <p>All fields validate live. The submit button unlocks once every rule passes.</p>
+        <h2>Create Account</h2>
+        <p>Fill out all fields below. The submit button enables once every field is valid.</p>
       </div>
 
       <form onSubmit={handleSubmit} className="reg-form" noValidate>

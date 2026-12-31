@@ -9,11 +9,8 @@ export default function App() {
       <div className="page-wrapper">
         <main className="app-container">
           <header className="app-header">
-            <span className="eyebrow">Context API &amp; useReducer</span>
             <h1>Task Manager</h1>
-            <p className="subtitle">
-              Global state management powered strictly by React Context and <code>useReducer</code>.
-            </p>
+            <p className="subtitle">Keep track of your daily tasks and mark progress as you go.</p>
           </header>
 
           <TaskInput />
@@ -21,7 +18,7 @@ export default function App() {
           <TaskList />
 
           <footer className="app-footer">
-            Tutedude React.js Assignment 2 &bull; Kumar Neelabh
+            Task Manager &middot; React Assignment 2
           </footer>
         </main>
       </div>

@@ -101,9 +101,8 @@ export default function PizzaOrderForm({ registeredUser }) {
     <section className="pizza-layout" aria-label="Mario's Pizza Ordering System">
       <form className="card form-card" onSubmit={handleSubmit} noValidate>
         <div className="card-header">
-          <span className="badge">Part 2 • Mario&apos;s Pizza Online Ordering</span>
-          <h2>Customize Your Pizza</h2>
-          <p>Real-time pricing updates as you pick sizes, crusts, toppings, and sides.</p>
+          <h2>Order a Pizza</h2>
+          <p>Select size, crust, toppings, and sides. Total updates automatically.</p>
         </div>
 
         <div className="two-col">

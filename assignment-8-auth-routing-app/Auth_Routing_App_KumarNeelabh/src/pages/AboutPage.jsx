@@ -3,11 +3,10 @@ import { Link } from 'react-router-dom';
 export default function AboutPage() {
   return (
     <section className="card prose-card">
-      <span className="pill">About This App</span>
-      <h1>Architecture Overview</h1>
+      <h1>About</h1>
       <p>
-        This project demonstrates production-style frontend architecture using plain React 18,
-        React Router v6, Context API authentication, and Jest + React Testing Library.
+        A multi-page React application with React Router v6, Context API authentication,
+        and automated component tests using Jest and React Testing Library.
       </p>
       <ul className="check-list">
         <li>Dynamic routes: <code>/profile/101</code>, <code>/profile/42</code>, and <code>/order/ORD-901</code></li>
