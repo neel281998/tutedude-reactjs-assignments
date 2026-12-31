@@ -1,0 +1,54 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Counter component matches snapshot 1`] = `
+<DocumentFragment>
+  <div
+    class="counter-card"
+  >
+    <h3>
+      Interactive Counter
+    </h3>
+    <p
+      class="muted"
+    >
+      Range enforced: 
+      <strong>
+        0
+      </strong>
+       to 
+      <strong>
+        10
+      </strong>
+    </p>
+    <div
+      class="counter-display"
+      data-testid="counter-value"
+    >
+      0
+    </div>
+    <div
+      class="counter-actions"
+    >
+      <button
+        class="btn btn-outline"
+        disabled=""
+        type="button"
+      >
+        Decrement
+      </button>
+      <button
+        class="btn btn-primary"
+        type="button"
+      >
+        Increment
+      </button>
+      <button
+        class="btn btn-outline"
+        type="button"
+      >
+        Reset
+      </button>
+    </div>
+  </div>
+</DocumentFragment>
+`;
