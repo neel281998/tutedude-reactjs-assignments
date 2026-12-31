@@ -8,8 +8,6 @@ export const MOVIES = [
     director: 'Christopher Nolan',
     duration: '148 min',
     synopsis: 'A skilled thief enters dreams to plant an idea deep inside a CEO’s subconscious.',
-    c1: '#1e3a8a',
-    c2: '#3b82f6',
   },
   {
     id: 2,
@@ -20,8 +18,6 @@ export const MOVIES = [
     director: 'Christopher Nolan',
     duration: '169 min',
     synopsis: 'Astronauts travel through a wormhole in search of a habitable planet for humanity.',
-    c1: '#0f172a',
-    c2: '#6366f1',
   },
   {
     id: 3,
@@ -32,8 +28,6 @@ export const MOVIES = [
     director: 'Christopher Nolan',
     duration: '152 min',
     synopsis: 'Batman faces his greatest psychological test as the Joker unleashes chaos on Gotham.',
-    c1: '#18181b',
-    c2: '#52525b',
   },
   {
     id: 4,
@@ -44,8 +38,6 @@ export const MOVIES = [
     director: 'Hayao Miyazaki',
     duration: '125 min',
     synopsis: 'A young girl enters a magical bathhouse world of spirits to rescue her parents.',
-    c1: '#0f766e',
-    c2: '#2dd4bf',
   },
   {
     id: 5,
@@ -56,8 +48,6 @@ export const MOVIES = [
     director: 'Bong Joon-ho',
     duration: '132 min',
     synopsis: 'Two families from opposite sides of society intertwine with darkly comedic tension.',
-    c1: '#3f6212',
-    c2: '#84cc16',
   },
   {
     id: 6,
@@ -68,8 +58,6 @@ export const MOVIES = [
     director: 'Frank Darabont',
     duration: '142 min',
     synopsis: 'Two imprisoned men bond over years, finding solace and redemption through hope.',
-    c1: '#7c2d12',
-    c2: '#f97316',
   },
   {
     id: 7,
@@ -80,8 +68,6 @@ export const MOVIES = [
     director: 'Joaquim Dos Santos',
     duration: '140 min',
     synopsis: 'Miles Morales leaps across the multiverse and meets an elite team of Spider-People.',
-    c1: '#9f1239',
-    c2: '#fb7185',
   },
   {
     id: 8,
@@ -92,8 +78,6 @@ export const MOVIES = [
     director: 'Denis Villeneuve',
     duration: '116 min',
     synopsis: 'A linguist works with the military to decipher the language of mysterious visitors.',
-    c1: '#334155',
-    c2: '#94a3b8',
   },
   {
     id: 9,
@@ -104,8 +88,6 @@ export const MOVIES = [
     director: 'Rajkumar Hirani',
     duration: '170 min',
     synopsis: 'Three engineering friends question academic pressure while chasing true passion.',
-    c1: '#b45309',
-    c2: '#fbbf24',
   },
   {
     id: 10,
@@ -116,8 +98,6 @@ export const MOVIES = [
     director: 'Denis Villeneuve',
     duration: '166 min',
     synopsis: 'Paul Atreides unites with the Fremen of Arrakis to avenge his family’s downfall.',
-    c1: '#92400e',
-    c2: '#d97706',
   },
   {
     id: 11,
@@ -128,8 +108,6 @@ export const MOVIES = [
     director: 'Damien Chazelle',
     duration: '107 min',
     synopsis: 'An ambitious jazz drummer pushes himself to the edge under a relentless conductor.',
-    c1: '#581c87',
-    c2: '#c084fc',
   },
   {
     id: 12,
@@ -140,7 +118,5 @@ export const MOVIES = [
     director: 'Rian Johnson',
     duration: '130 min',
     synopsis: 'A sharp detective untangles secrets after a renowned novelist dies at his estate.',
-    c1: '#115e59',
-    c2: '#14b8a6',
   },
 ];

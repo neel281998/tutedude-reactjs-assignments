@@ -1,5 +1,3 @@
-import { getAvatarDataUri } from './avatars.js';
-
 export default function ProfileHeader({
   name,
   title,
@@ -7,32 +5,24 @@ export default function ProfileHeader({
   avatar,
   avatarIndex,
   totalAvatars,
-  isOnline,
 }) {
   return (
     <div className="profile-header">
-      <div className="avatar-wrapper">
+      <div className="avatar-col">
         <img
-          src={getAvatarDataUri(avatar)}
-          alt={`${name} - ${avatar.label}`}
-          className="profile-avatar"
+          src={avatar.src}
+          alt={`${name} — ${avatar.label}`}
+          className="avatar-img"
         />
-        <span className="avatar-counter">
-          {avatarIndex + 1} / {totalAvatars}
+        <span className="avatar-caption">
+          Photo {avatarIndex + 1} of {totalAvatars}
         </span>
-        {isOnline && <span className="status-dot" title="Available for projects" />}
       </div>
-      <div className="profile-meta">
-        <div className="profile-eyebrow">{avatar.label}</div>
-        <h2 className="profile-name">{name}</h2>
-        <p className="profile-title">{title}</p>
-        <p className="profile-location">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
-            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
-            <circle cx="12" cy="10" r="3" />
-          </svg>
-          {location}
-        </p>
+
+      <div className="profile-info">
+        <h1 className="profile-name">{name}</h1>
+        <p className="profile-role">{title}</p>
+        <p className="profile-location">{location}</p>
       </div>
     </div>
   );

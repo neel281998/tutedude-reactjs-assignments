@@ -6,29 +6,24 @@ import { AVATARS } from './avatars.js';
 
 const PROFILE_DATA = {
   name: 'Kumar Neelabh',
-  title: 'Frontend & Full-Stack React Developer',
+  title: 'Frontend Developer',
   location: 'Bengaluru, India',
-  bio: 'Passionate about building crisp, accessible, and fast web interfaces with plain React, modern JavaScript, and thoughtful component architecture. Currently mastering state management, hooks, and performance.',
-  stats: [
-    { label: 'Projects', value: '24+' },
-    { label: 'Commits', value: '680+' },
-    { label: 'Experience', value: '2 Yrs' },
-  ],
+  bio: 'I build clean, responsive web interfaces using React and modern JavaScript. Currently focusing on component architecture, state management, and readable CSS.',
   skills: [
-    { id: 1, name: 'React.js', level: 'Advanced', category: 'Frontend' },
-    { id: 2, name: 'JavaScript (ES6+)', level: 'Advanced', category: 'Core' },
-    { id: 3, name: 'HTML5 & CSS3', level: 'Expert', category: 'Frontend' },
-    { id: 4, name: 'Git & GitHub', level: 'Proficient', category: 'Tools' },
-    { id: 5, name: 'REST APIs', level: 'Proficient', category: 'Backend' },
-    { id: 6, name: 'Responsive Design', level: 'Advanced', category: 'Frontend' },
-    { id: 7, name: 'Node.js', level: 'Intermediate', category: 'Backend' },
-    { id: 8, name: 'Problem Solving', level: 'Advanced', category: 'Core' },
+    'React.js',
+    'JavaScript (ES6+)',
+    'HTML5',
+    'CSS3',
+    'Git & GitHub',
+    'REST APIs',
+    'Responsive Design',
+    'Node.js',
   ],
 };
 
 export default function PortfolioCard({ theme, onToggleTheme }) {
   const [avatarIndex, setAvatarIndex] = useState(0);
-  const [likes, setLikes] = useState(42);
+  const [likes, setLikes] = useState(12);
   const [likedByMe, setLikedByMe] = useState(false);
   const [alertMessage, setAlertMessage] = useState('');
 
@@ -48,30 +43,22 @@ export default function PortfolioCard({ theme, onToggleTheme }) {
 
   const handleShowAlert = () => {
     setAlertMessage(
-      `Hello! Thanks for visiting ${PROFILE_DATA.name}'s portfolio card. You are currently viewing avatar "${AVATARS[avatarIndex].label}" in ${theme} mode.`
+      `Thanks for checking out ${PROFILE_DATA.name}'s profile. Current photo: ${AVATARS[avatarIndex].label} (${theme} theme).`
     );
   };
 
   const handleNativeAlert = () => {
-    window.alert(`Hi there! I'm ${PROFILE_DATA.name}, a ${PROFILE_DATA.title}.`);
+    window.alert(`Hi, I'm ${PROFILE_DATA.name} — ${PROFILE_DATA.title} from ${PROFILE_DATA.location}.`);
   };
 
   return (
-    <section className="portfolio-section" aria-label="Portfolio Card Application">
-      <div className="section-intro">
-        <span className="pill-tag">Part A • Components, Props &amp; State</span>
-        <h1>Developer Portfolio Card</h1>
-        <p>Reusable React components powered by dynamic props, event handlers, and state.</p>
-      </div>
-
+    <section className="portfolio-wrap" aria-label="Portfolio Card">
       {alertMessage && (
-        <div className="alert-banner" role="alert">
-          <div>
-            <strong>Portfolio Alert:</strong> {alertMessage}
-          </div>
+        <div className="notice" role="alert">
+          <span>{alertMessage}</span>
           <button
             type="button"
-            className="alert-close"
+            className="notice-close"
             onClick={() => setAlertMessage('')}
             aria-label="Dismiss alert"
           >
@@ -80,56 +67,37 @@ export default function PortfolioCard({ theme, onToggleTheme }) {
         </div>
       )}
 
-      <article className="portfolio-card">
-        <div className="card-cover" />
+      <article className="card profile-card">
+        <ProfileHeader
+          name={PROFILE_DATA.name}
+          title={PROFILE_DATA.title}
+          location={PROFILE_DATA.location}
+          avatar={AVATARS[avatarIndex]}
+          avatarIndex={avatarIndex}
+          totalAvatars={AVATARS.length}
+        />
 
-        <div className="card-body">
-          <ProfileHeader
-            name={PROFILE_DATA.name}
-            title={PROFILE_DATA.title}
-            location={PROFILE_DATA.location}
-            avatar={AVATARS[avatarIndex]}
-            avatarIndex={avatarIndex}
-            totalAvatars={AVATARS.length}
-            isOnline={true}
-          />
+        <p className="profile-bio">{PROFILE_DATA.bio}</p>
 
-          <p className="profile-bio">{PROFILE_DATA.bio}</p>
-
-          <div className="stats-grid">
-            {PROFILE_DATA.stats.map((stat) => (
-              <div key={stat.label} className="stat-box">
-                <span className="stat-value">{stat.value}</span>
-                <span className="stat-label">{stat.label}</span>
-              </div>
+        <div className="section-block">
+          <h2 className="section-heading">Skills</h2>
+          <div className="skills-row">
+            {PROFILE_DATA.skills.map((skill) => (
+              <SkillBadge key={skill} name={skill} />
             ))}
           </div>
-
-          <div className="skills-block">
-            <h3>Skills &amp; Technologies (Dynamic Props)</h3>
-            <div className="skills-list">
-              {PROFILE_DATA.skills.map((skill) => (
-                <SkillBadge
-                  key={skill.id}
-                  name={skill.name}
-                  level={skill.level}
-                  category={skill.category}
-                />
-              ))}
-            </div>
-          </div>
-
-          <ActionBar
-            theme={theme}
-            onToggleTheme={onToggleTheme}
-            onCyclePhoto={handleCyclePhoto}
-            onShowAlert={handleShowAlert}
-            onNativeAlert={handleNativeAlert}
-            likes={likes}
-            likedByMe={likedByMe}
-            onLike={handleLike}
-          />
         </div>
+
+        <ActionBar
+          theme={theme}
+          onToggleTheme={onToggleTheme}
+          onCyclePhoto={handleCyclePhoto}
+          onShowAlert={handleShowAlert}
+          onNativeAlert={handleNativeAlert}
+          likes={likes}
+          likedByMe={likedByMe}
+          onLike={handleLike}
+        />
       </article>
     </section>
   );

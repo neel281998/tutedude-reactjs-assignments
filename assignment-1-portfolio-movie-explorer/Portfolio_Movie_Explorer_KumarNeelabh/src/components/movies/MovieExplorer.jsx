@@ -38,11 +38,10 @@ export default function MovieExplorer() {
   };
 
   return (
-    <section className="movies-section" aria-label="Movie Database Explorer">
-      <div className="section-intro">
-        <span className="pill-tag">Part B • Search, Filter &amp; Conditional UI</span>
+    <section className="movies-wrap" aria-label="Movie Explorer">
+      <div className="page-head">
         <h1>Movie Explorer</h1>
-        <p>Search our local catalog of {MOVIES.length} curated films and save your favourites.</p>
+        <p>Search {MOVIES.length} movies by title, genre, or director.</p>
       </div>
 
       <SearchBar
@@ -60,45 +59,43 @@ export default function MovieExplorer() {
 
       <div className="movies-layout">
         <div className="movies-main">
-          {/* Conditional Rendering: 3 Explicit States */}
           {!trimmedQuery && !browseAll ? (
-            <div className="state-box">
-              <div className="state-icon" aria-hidden="true">🎬</div>
-              <h3>Start typing to discover movies</h3>
-              <p>Enter a movie title, genre (e.g., Sci-Fi, Drama), or director above to filter the catalog.</p>
+            <div className="empty-state">
+              <p className="empty-title">Start typing to search the movie list.</p>
+              <p className="muted-sm">
+                Try searching for a title like &ldquo;Inception&rdquo;, a director, or pick a genre above.
+              </p>
               <button
                 type="button"
                 className="btn btn-primary"
                 onClick={() => setBrowseAll(true)}
               >
-                Browse All {MOVIES.length} Movies
+                Browse all {MOVIES.length} movies
               </button>
             </div>
           ) : filteredMovies.length === 0 ? (
-            <div className="state-box state-empty">
-              <div className="state-icon" aria-hidden="true">🔍</div>
-              <h3>No matching movies found</h3>
-              <p>
-                Nothing matched <strong>&ldquo;{query}&rdquo;</strong>. Try another keyword or reset your search.
-              </p>
-              <button type="button" className="btn btn-secondary" onClick={handleReset}>
-                Reset Search
+            <div className="empty-state">
+              <p className="empty-title">No movies match &ldquo;{query.trim()}&rdquo;.</p>
+              <p className="muted-sm">Try a different title, genre, or director name.</p>
+              <button type="button" className="btn" onClick={handleReset}>
+                Clear search
               </button>
             </div>
           ) : (
             <>
-              <div className="results-header">
-                <span className="results-count">
-                  Showing <strong>{filteredMovies.length}</strong>{' '}
-                  {filteredMovies.length === 1 ? 'movie' : 'movies'}
-                  {trimmedQuery ? ` for "${query.trim()}"` : ' (Full Catalog)'}
+              <div className="results-bar">
+                <span className="muted-sm">
+                  Showing {filteredMovies.length}{' '}
+                  {filteredMovies.length === 1 ? 'result' : 'results'}
+                  {trimmedQuery ? ` for "${query.trim()}"` : ''}
                 </span>
                 {browseAll && !trimmedQuery && (
-                  <button type="button" className="btn btn-ghost" onClick={handleReset}>
-                    Hide Catalog
+                  <button type="button" className="link-btn" onClick={handleReset}>
+                    Hide list
                   </button>
                 )}
               </div>
+
               <div className="movie-grid">
                 {filteredMovies.map((movie) => (
                   <MovieCard

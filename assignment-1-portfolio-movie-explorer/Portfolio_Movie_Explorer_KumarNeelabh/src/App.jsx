@@ -15,23 +15,17 @@ export default function App() {
   };
 
   return (
-    <div className="app-shell">
-      <header className="topbar">
-        <div className="topbar-inner">
-          <div className="brand">
-            <span className="brand-mark">R</span>
-            <div>
-              <strong>React Essentials</strong>
-              <small>Assignment 1 &bull; Kumar Neelabh</small>
-            </div>
-          </div>
+    <div className="app">
+      <header className="header">
+        <div className="header-inner">
+          <span className="site-title">Kumar Neelabh</span>
 
-          <nav className="tab-nav" role="tablist" aria-label="Mini Projects">
+          <nav className="tabs" role="tablist" aria-label="Projects">
             <button
               type="button"
               role="tab"
               aria-selected={activeTab === 'portfolio'}
-              className={`tab-btn ${activeTab === 'portfolio' ? 'active' : ''}`}
+              className={`tab ${activeTab === 'portfolio' ? 'is-active' : ''}`}
               onClick={() => setActiveTab('portfolio')}
             >
               Portfolio Card
@@ -40,7 +34,7 @@ export default function App() {
               type="button"
               role="tab"
               aria-selected={activeTab === 'movies'}
-              className={`tab-btn ${activeTab === 'movies' ? 'active' : ''}`}
+              className={`tab ${activeTab === 'movies' ? 'is-active' : ''}`}
               onClick={() => setActiveTab('movies')}
             >
               Movie Explorer
@@ -49,16 +43,16 @@ export default function App() {
 
           <button
             type="button"
-            className="theme-toggle"
+            className="btn btn-subtle"
             onClick={toggleTheme}
             aria-label={`Switch to ${theme === 'light' ? 'dark' : 'light'} mode`}
           >
-            {theme === 'light' ? '🌙 Dark' : '☀️ Light'}
+            {theme === 'light' ? 'Dark' : 'Light'}
           </button>
         </div>
       </header>
 
-      <main className="main-content">
+      <main className="container">
         {activeTab === 'portfolio' ? (
           <PortfolioCard theme={theme} onToggleTheme={toggleTheme} />
         ) : (
@@ -67,7 +61,9 @@ export default function App() {
       </main>
 
       <footer className="footer">
-        <p>Tutedude React.js Assignment 1 &bull; Built with Plain React 18 &amp; CSS</p>
+        <div className="footer-inner">
+          <span>React Assignment 1 &middot; Portfolio &amp; Movie Explorer</span>
+        </div>
       </footer>
     </div>
   );

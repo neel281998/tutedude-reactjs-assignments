@@ -2,12 +2,8 @@ const QUICK_GENRES = ['Sci-Fi', 'Action', 'Animation', 'Drama', 'Thriller'];
 
 export default function SearchBar({ query, onChange, onReset, onQuickPick }) {
   return (
-    <div className="search-wrapper">
-      <div className="search-bar">
-        <svg className="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
-          <circle cx="11" cy="11" r="8" />
-          <line x1="21" y1="21" x2="16.65" y2="16.65" />
-        </svg>
+    <div className="search-area">
+      <div className="search-row">
         <input
           type="text"
           value={query}
@@ -17,19 +13,19 @@ export default function SearchBar({ query, onChange, onReset, onQuickPick }) {
           className="search-input"
         />
         {query && (
-          <button type="button" className="btn btn-reset" onClick={onReset}>
-            Reset
+          <button type="button" className="btn" onClick={onReset}>
+            Clear
           </button>
         )}
       </div>
 
-      <div className="quick-chips">
-        <span className="quick-label">Try:</span>
+      <div className="genre-filters">
+        <span className="filter-label">Genres:</span>
         {QUICK_GENRES.map((genre) => (
           <button
             key={genre}
             type="button"
-            className={`chip ${query.toLowerCase() === genre.toLowerCase() ? 'active' : ''}`}
+            className={`filter-link ${query.toLowerCase() === genre.toLowerCase() ? 'is-active' : ''}`}
             onClick={() => onQuickPick(genre)}
           >
             {genre}
