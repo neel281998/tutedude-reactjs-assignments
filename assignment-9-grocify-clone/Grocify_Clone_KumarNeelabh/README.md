@@ -2,7 +2,8 @@
 
 **Student:** Kumar Neelabh  
 **Stack:** Plain React 18 (JS/JSX), Vite, TailwindCSS v3 & Framer Motion  
-**Live Deployment:** _Pending Vercel deployment_
+**Live Deployment:** https://tutedude-a9-grocify-clone.vercel.app  
+**GitHub Repository:** https://github.com/neel281998/tutedude-reactjs-assignments/tree/main/assignment-9-grocify-clone/Grocify_Clone_KumarNeelabh
 
 ## Features Implemented
 - **Sticky Responsive Navbar (`Navbar.jsx`):** `"Grocify Website"` logo, smooth-scrolling links (`Home`, `About Us`, `Process`, `Contact Us`), search input logging query to `console.log()`, Wishlist & Cart icon badges, Light/Dark theme switch, and animated Framer Motion mobile hamburger drawer.

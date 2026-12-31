@@ -2,7 +2,8 @@
 
 **Student:** Kumar Neelabh  
 **Stack:** Plain React 18 (JS/JSX), React Router v6, Context API, Jest, React Testing Library & Plain CSS  
-**Live Deployment:** _Pending Vercel deployment_
+**Live Deployment:** https://tutedude-a8-auth-routing-app.vercel.app  
+**GitHub Repository:** https://github.com/neel281998/tutedude-reactjs-assignments/tree/main/assignment-8-auth-routing-app/Auth_Routing_App_KumarNeelabh
 
 ## Parts Implemented
 - **Part A — React Router:** `BrowserRouter`, `NavLink` active styles, `/`, `/about`, `/login`, `/signup`, nested `/dashboard` (`/dashboard/counter`, `/dashboard/orders`), dynamic routes (`/profile/:userId`, `/order/:orderId`), and 404 fallback.

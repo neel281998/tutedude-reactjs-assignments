@@ -2,7 +2,8 @@
 
 **Student:** Kumar Neelabh  
 **Stack:** Plain React 18 (Class Components, JS/JSX) & Plain CSS with Vite  
-**Live Deployment:** _Pending Vercel deployment_
+**Live Deployment:** https://tutedude-a4-student-grade-tracker.vercel.app  
+**GitHub Repository:** https://github.com/neel281998/tutedude-reactjs-assignments/tree/main/assignment-4-student-grade-tracker/Student_Grade_Tracker_KumarNeelabh
 
 ## Features Implemented
 - **Class-Based Architecture:** Every component (`App`, `StudentForm`, `ControlsBar`, `StudentList`, `StudentItem`, `LifecycleLog`) extends `React.Component` with `constructor`, `super`, `this.state`, and `setState()`.

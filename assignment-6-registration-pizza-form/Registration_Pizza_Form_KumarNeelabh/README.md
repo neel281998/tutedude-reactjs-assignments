@@ -2,7 +2,8 @@
 
 **Student:** Kumar Neelabh  
 **Stack:** Plain React 18 (JavaScript + JSX) & Plain CSS with Vite  
-**Live Deployment:** _Pending Vercel deployment_
+**Live Deployment:** https://tutedude-a6-registration-pizza.vercel.app  
+**GitHub Repository:** https://github.com/neel281998/tutedude-reactjs-assignments/tree/main/assignment-6-registration-pizza-form/Registration_Pizza_Form_KumarNeelabh
 
 ## Features Implemented
 - **User Registration Form:** Name, Email, Phone, Password (with strength meter), Confirm Password, Gender radio group, and Terms checkbox with real-time validation, disabled submit until valid, inline error messages, Reset button, `localStorage` save, and confirmation card.

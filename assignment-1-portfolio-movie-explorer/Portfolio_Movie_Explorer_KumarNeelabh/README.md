@@ -2,7 +2,8 @@
 
 **Student:** Kumar Neelabh  
 **Stack:** Plain React 18 (JavaScript + JSX) & Plain CSS with Vite  
-**Live Deployment:** _Pending Vercel deployment_
+**Live Deployment:** https://tutedude-a1-portfolio-movie.vercel.app  
+**GitHub Repository:** https://github.com/neel281998/tutedude-reactjs-assignments/tree/main/assignment-1-portfolio-movie-explorer/Portfolio_Movie_Explorer_KumarNeelabh
 
 ## Features Implemented
 

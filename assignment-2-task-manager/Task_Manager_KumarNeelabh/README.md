@@ -2,7 +2,8 @@
 
 **Student:** Kumar Neelabh  
 **Stack:** Plain React 18 (JavaScript + JSX) & Plain CSS with Vite  
-**Live Deployment:** _Pending Vercel deployment_
+**Live Deployment:** https://tutedude-a2-task-manager.vercel.app  
+**GitHub Repository:** https://github.com/neel281998/tutedude-reactjs-assignments/tree/main/assignment-2-task-manager/Task_Manager_KumarNeelabh
 
 ## Features Implemented
 - **Context API Setup:** Dedicated `TaskContext` and `TaskProvider` exposing global state and dispatch via `useTasks()`.

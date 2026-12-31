@@ -2,7 +2,8 @@
 
 **Student:** Kumar Neelabh  
 **Stack:** Plain React 18 (JavaScript + JSX) & Plain CSS with Vite  
-**Live Deployment:** _Pending Vercel deployment_
+**Live Deployment:** https://tutedude-a3-weather-dashboard.vercel.app  
+**GitHub Repository:** https://github.com/neel281998/tutedude-reactjs-assignments/tree/main/assignment-3-weather-dashboard/Weather_Dashboard_KumarNeelabh
 
 ## Features Implemented
 - **Data Fetching with `useEffect`:** Fetches live weather on mount (default: `London`) and whenever the selected city changes. Works out-of-the-box via **Open-Meteo** (no API key required) and automatically uses **OpenWeatherMap** if `VITE_OPENWEATHER_API_KEY` is provided (see `.env.example`).

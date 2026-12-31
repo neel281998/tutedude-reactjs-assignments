@@ -2,7 +2,8 @@
 
 **Student:** Kumar Neelabh  
 **Stack:** Plain React 18 (JavaScript + JSX) & Plain CSS with Vite  
-**Live Deployment:** _Pending Vercel deployment_
+**Live Deployment:** https://tutedude-a5-expense-tracker.vercel.app  
+**GitHub Repository:** https://github.com/neel281998/tutedude-reactjs-assignments/tree/main/assignment-5-expense-tracker/Expense_Tracker_KumarNeelabh
 
 ## Custom Hooks Built
 - `useLocalStorage`: Generic persistent state synced with browser `localStorage` and cross-tab `storage` events.
